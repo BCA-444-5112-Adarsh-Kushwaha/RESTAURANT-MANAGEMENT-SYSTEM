@@ -1,2 +1,2 @@
 # RESTAURANT-MANAGEMENT-SYSTEM
-This is my final year project
+The Restaurant Management System is a web-based application designed to manage the daily operations of a restaurant. It helps in handling orders, billing, table reservations, and customer management efficiently.
